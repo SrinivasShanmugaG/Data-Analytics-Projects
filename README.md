@@ -1,2 +1,2 @@
 # portfolio_projects
-Data Analytics Projects
+Full Stack and Data Analytics projects
